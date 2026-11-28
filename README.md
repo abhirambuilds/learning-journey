@@ -176,6 +176,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [3904-smallest-stable-index-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -226,6 +227,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -276,6 +278,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -319,6 +322,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [1882-process-tasks-using-servers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/abhirambuilds/learning-journey-2025/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
