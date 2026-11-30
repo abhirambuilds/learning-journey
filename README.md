@@ -129,6 +129,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [1254-number-of-closed-islands](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -428,6 +429,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0706-design-hashmap](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0706-design-hashmap/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -569,6 +571,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0304-range-sum-query-2d-immutable](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0706-design-hashmap](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0706-design-hashmap/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
