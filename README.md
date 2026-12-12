@@ -54,6 +54,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [3525-find-x-value-of-array-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3525-find-x-value-of-array-ii/) | Hard |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3870-count-commas-in-range](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3870-count-commas-in-range/) | Easy |
@@ -172,6 +173,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -233,6 +235,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Sliding Window
@@ -285,6 +288,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Prefix Sum
