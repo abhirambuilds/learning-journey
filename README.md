@@ -557,6 +557,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhirambuilds/learning-journey-2025/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/abhirambuilds/learning-journey-2025/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
