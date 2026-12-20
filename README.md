@@ -85,6 +85,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0049-group-anagrams](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0053-maximum-subarray/) | Medium |
+| [0054-spiral-matrix](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0054-spiral-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -583,6 +584,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0054-spiral-matrix/) | Medium |
 | [0682-baseball-game](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0867-transpose-matrix/) | Easy |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
@@ -759,6 +761,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0054-spiral-matrix/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0835-image-overlap](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0835-image-overlap/) | Medium |
 | [0867-transpose-matrix](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0867-transpose-matrix/) | Easy |
