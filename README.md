@@ -38,6 +38,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0069-sqrtx](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0367-valid-perfect-square/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0441-arranging-coins](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0441-arranging-coins/) | Easy |
@@ -965,4 +966,8 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/abhirambuilds/learning-journey-2025/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
