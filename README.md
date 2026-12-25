@@ -44,6 +44,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0441-arranging-coins](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0441-arranging-coins/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0836-rectangle-overlap/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -429,6 +430,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0268-missing-number](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0371-sum-of-two-integers](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/abhirambuilds/learning-journey-2025/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/abhirambuilds/learning-journey-2025/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -837,6 +839,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0100-same-tree](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0672-bulb-switcher-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -852,6 +855,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0572-subtree-of-another-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/abhirambuilds/learning-journey-2025/tree/main/1254-number-of-closed-islands/) | Medium |
