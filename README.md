@@ -215,6 +215,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 | [0162-find-peak-element](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0268-missing-number](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0367-valid-perfect-square](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0374-guess-number-higher-or-lower/) | Easy |
@@ -884,6 +885,7 @@ This repo tracks my learning and growth from **2025--2026**, as I build proof-of
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/abhirambuilds/learning-journey-2025/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
